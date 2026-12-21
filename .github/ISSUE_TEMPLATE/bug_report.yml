@@ -1,0 +1,34 @@
+name: Something went wrong
+description: A crash, a softlock, a shop or menu problem, or anything that didn't work.
+labels: ["bug"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Share code
+      description: Randomizer page on the main menu, Copy share code.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Randomizer version
+      description: The number in the zip's name, for example 0.2.0.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Where you were, what you did, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: randomizer.log
+      description: Drag the file in here. It is in the DuskfadeRandomizer folder inside the game folder (Steam, right-click Duskfade, Manage, Browse local files).
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots or anything else

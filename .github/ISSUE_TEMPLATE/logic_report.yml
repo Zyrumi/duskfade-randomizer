@@ -1,0 +1,30 @@
+name: Logic report
+description: A seed expected a spot you couldn't reach, or you reached something with a trick, a glitch or by going out of bounds.
+labels: ["logic"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Share code
+      description: Randomizer page on the main menu, Copy share code.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Randomizer version
+      description: The number in the zip's name, for example 0.2.0.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Logic report file
+      description: Open the Duskfade Randomizer Logic Report shortcut, tag what needed a trick, a glitch, out of bounds or a very hard move (Extreme), save, and drag the saved file in here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What you found
+      description: The level and spot, what you had at the time, and how you got there (or what stopped you).
+    validations:
+      required: true
