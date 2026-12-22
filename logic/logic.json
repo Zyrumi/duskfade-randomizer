@@ -1,0 +1,4274 @@
+{
+ "format": 1,
+ "engine": 1,
+ "version": 1,
+ "rules": {
+  "unsafe_arrivals": {
+   "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Kept on its normal pairing with Boss4|PuertaDesert, so you can only get to the arena from the Desert.",
+   "Boss4|PuertaBoss4": "inside Wilhelm's arena: the fight starts and locks you in, Retry puts you back here, and it needs every ability (seed 666, 2026-12-17). Kept on its normal pairing with the Time Anchor room (AnclaBoss4), so the arena is only entered from the Desert, the normal way."
+  },
+  "trap_arrivals": {
+   "Caves_GB|CavesStart": {
+    "needs": [
+     "Hook"
+    ],
+    "extreme": [
+     [
+      "Time Bomb"
+     ]
+    ],
+    "optional": true,
+    "_note": "Starstone Mines: on the way to the Hook story spot a platform moves as soon as you step on it, and getting back up needs the Hook, or the Time Bomb (extreme). So the whole level is locked until you hold the Hook, or the Time Bomb when the seed's logic allows Extreme (user, 2026-12-22). optional: left open in a seed that only has these behind this lock (older seeds, Shuffle items off)."
+   },
+   "Caves_GB|PuertaWrath": {
+    "needs": [
+     "Hook"
+    ],
+    "extreme": [
+     [
+      "Time Bomb"
+     ]
+    ],
+    "optional": true,
+    "_note": "Starstone Mines: on the way to the Hook story spot a platform moves as soon as you step on it, and getting back up needs the Hook, or the Time Bomb (extreme). So the whole level is locked until you hold the Hook, or the Time Bomb when the seed's logic allows Extreme (user, 2026-12-22). optional: left open in a seed that only has these behind this lock (older seeds, Shuffle items off)."
+   },
+   "Guayota_GB|PuertaVolcan": {
+    "needs": [
+     "Hook"
+    ],
+    "_note": "Prison of the Beast: Guayota's fight starts on arrival and you can't leave without the Hook; retry puts you back into the fight (user, 2026-12-18). Seed logic adds the needs to both sides of this door; until you hold them, every exit that leads here sends you back to the door you walked into (helper shut= lines, exits.lua)."
+   }
+  },
+  "doors": {
+   "School3|PuertaSchool2B": {
+    "in": "never",
+    "out": [
+     "Pendulum",
+     "Sundial"
+    ],
+    "_note": "Clockwork Academy (Craftsman's Wing), Door to Apprentice's Wing: arriving here you're stuck at the door; the retry warp puts you at the level start (user tracker marks, seed 372307231, 2026-12-20). Reaching it from the level needs the Pendulum and the Sundial (user, 2026-12-21; Pendulum alone out of bounds is untested, so it waits for a report)."
+   },
+   "Sky2|PuertaSky1": {
+    "in": [
+     "Sundial",
+     "Hook"
+    ],
+    "_note": "Royal Highroads from Celestial Kingdom: marked a dead end in seed 571207744 (no Sundial yet). The level can't be moved around without the Sundial and the Hook (level rule), so arriving here needs both; the retry warp still gets you on with Tricks. Not sure yet, to be checked (user, 2026-12-20)."
+   },
+   "School1|PuertaSchool2": {
+    "in": [
+     "Hook"
+    ],
+    "out": [
+     "Hook"
+    ],
+    "_note": "Clockwork Academy, Door to Apprentice's Wing: needs the Hook to go through (user tracker marks, seed 571207744, 2026-12-20). Arriving through it an invisible wall (Bp_BloqueoConMensaje, normally switched off by the cutscene past it) shut you in until a retry warp; the mod switches it off on seed saves (unlocks.lua, seen 2026-12-21), so the Hook rule stands."
+   },
+   "AncientTemple1_GB|PuertaBurntForest": {
+    "in": "never",
+    "_note": "Timeflux Channeler I, the far end. The level needs nothing to beat from its entrance (user, 2026-12-20). Arriving here (from the exit) there is an invisible wall, the user thinks: you can walk back out, or retry warp to the entrance (user, 2026-12-20)."
+   },
+   "Desert|PuertaBoss4": {
+    "out": [
+     "Hook"
+    ],
+    "_note": "The boss door is past the first hook point; the Desert can only be crossed with the Hook (user, 2026-12-19)."
+   },
+   "Caves_GB|CavesStart": {
+    "out": [
+     "Hook"
+    ],
+    "_note": "Starstone Mines, the entrance (Door to Scorched Grove): once in, you can't leave by it without the Hook. Not a dead end: the teleport pad is reachable before the story spot that gives the Hook in the normal game (user, 2026-12-22)."
+   },
+   "Caves_GB|PuertaWrath": {
+    "in": [
+     "Hook"
+    ],
+    "out": [
+     "Hook"
+    ],
+    "_note": "Starstone Mines, Door to Howling Geode: past the Hook story spot, and nothing gets you on from there without the Hook (user, 2026-12-22). Arriving here is assumed to need it too (strict); not known whether the Time Bomb gets you through."
+   },
+   "Desert|PuertaMiniboss4": {
+    "in": [
+     "Hook"
+    ],
+    "_note": "The Desert's entrance: the whole level sits past the first hook point, so arriving here without the Hook you can only walk back out. Retrying puts you back at this same door (user, softlock seed 174, 2026-12-20)."
+   },
+   "Forest4|PuertaTickTown": {
+    "in": [
+     "Sundial"
+    ],
+    "_note": "Deepthorne from Tick Town: every check and the teleport pad are past a part that normally needs the Sundial (the Hook is not enough); with nothing it is extreme (evidence). On to the Door to Timeflux Channeler IV still needs the Hook. Going back out from the pad needs nothing (seed 571207744 log, 2026-12-18). (user, 2026-12-22)."
+   },
+   "Forest4|PuertaAncientTemple4": {
+    "in": [
+     "Hook"
+    ],
+    "out": [
+     "Hook"
+    ],
+    "_note": "Blocked for now until the Hook. Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19)."
+   },
+   "Archipelagos|PuertaAncientTemple": {
+    "_note": "Lantern Port, Door to Timeflux Channeler II. Was marked behind a Stopwatch rock (seed 571207744); the Stopwatch never blocks progress outside Timeflux Channeler II (user, 2026-12-21), so no requirement."
+   },
+   "Forest1|PuertaForest1": {
+    "in": [
+     "Sundial"
+    ],
+    "out": [
+     "Sundial"
+    ],
+    "_note": "Blocked for now until the Sundial. Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19)."
+   },
+   "SkyPalace|PuertaBoss3": {
+    "in": [
+     "Sundial"
+    ],
+    "out": [
+     "Sundial"
+    ],
+    "_note": "Needs the Sundial to go through; a Time Bomb jump also works (trick, evidence). Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19)."
+   },
+   "AncientTemple4|PuertaCanyon": {
+    "in": "never",
+    "out": [
+     "Sundial"
+    ],
+    "_note": "Timeflux Channeler IV, the far end. Arriving here an invisible wall stops you; you can walk back out, or retry warp to the entrance. From the entrance the level needs the Sundial (user, softlock seed 174, 2026-12-20)."
+   },
+   "AncientTemple3|PuertaObservatory": {
+    "in": [
+     "Pendulum"
+    ],
+    "out": [
+     "Hook",
+     "Pendulum"
+    ],
+    "_note": "Timeflux Channeler III, the exit (top). From the exit down to the entrance needs the Pendulum (the fights), or a retry warp. From the entrance up to the exit needs the Hook and the Pendulum (user, softlock seed 174, 2026-12-20)."
+   },
+   "AncientTemple2|PuertaSchool": {
+    "in": "never",
+    "out": [
+     "Stopwatch"
+    ],
+    "_note": "Timeflux Channeler II, the exit. Arriving here you can only get on by retry warp (Tricks logic) or go back out (user tracker marks, seed 571207744, 2026-12-18/19). Getting through the level needs the Stopwatch (user, 2026-12-20). The user guesses there is no invisible wall here (unlike I and IV), so the dead end is probably the Stopwatch part; kept as a dead end until known."
+   },
+   "School3|PuertaSadnessB": {
+    "in": [
+     "Crunia's Wings"
+    ],
+    "out": [
+     "Crunia's Wings"
+    ],
+    "_note": "Clockwork Academy: reaching this door needs the regular Wings. The Wings Upgrade only teleports you to the nearest pad, so upgrades stay out of logic (user tracker mark, seed 571207744, 2026-12-19)."
+   },
+   "Boss3|PuertaSkyPalace": {
+    "_note": "Veiled Chambers, Father Goath: only this one door, and the fight needs the Sundial. Not a trap: you can walk back out the way you came, so the door stays open (user, 2026-12-18). Its one chest gives the first Max Potion (story rule count:PocionesMax:1 needs the Sundial)."
+   },
+   "School3|PuertaLibrary": {
+    "in": "never",
+    "out": [
+     "Pendulum",
+     "Sundial"
+    ],
+    "_note": "Craftsman's Wing, Door to Great Library: arrival is the end of the level; you can only leave back out. It sits in the part with Gasha coin 1 and chests 1-3, which need the Pendulum and the Sundial (user, seed 174, 2026-12-21; the mark said the Pendulum, strict: the Sundial too)."
+   },
+   "Catacombs|PuertaMiniboss4": {
+    "in": [
+     "Crunia's Wings",
+     "Sundial"
+    ],
+    "out": [
+     "Crunia's Wings"
+    ],
+    "_note": "Clockmaker's Rest, the exit to Solitude: needs the Wings. Arriving through it, getting back into the level needs the Wings and the Sundial, or the retry warp (user, seed 174, 2026-12-21). At the Wings story spot the game puts them on you until you retry: no glide, but the flight rings work (a boost and an extra air roll). That was barely not enough to reach the last ring and this exit, so the temporary Wings don't count. Unknown: whether they reach the Stopwatch room (user, seed 372307231, 2026-12-20)."
+   },
+   "MiniBoss4|PuertaDesert": {
+    "in": [
+     "Crunia's Wings"
+    ],
+    "out": [
+     "Crunia's Wings"
+    ],
+    "_note": "Solitude can't be crossed without the Wings. The Catacombs door is the entrance (main area). Arriving by the Desert door is only a temporary dead end: a retry warps you to the entrance, so you can leave that way (Tricks logic, retry warp) (user, 2026-12-18)."
+   }
+  },
+  "kinds": {
+   "crystal": [
+    "Pendulum"
+   ]
+  },
+  "missable": {
+   "unlock:Habilidades:1": "Apprentice's Wing, Tailord's Pendulum story spot: holding the Pendulum already, you can break the practice crystals before talking to Tailord, and then the spot never comes (user, seed 372307231, 2026-12-19). No ability or gadget is placed here."
+  },
+  "level_spots": {
+   "Sky2": [
+    "Sundial",
+    "Hook"
+   ],
+   "Desert": [
+    "Hook"
+   ],
+   "AncientTemple4": [
+    "Sundial"
+   ],
+   "Caves_GB": [
+    "Hook"
+   ],
+   "Sky1": [
+    "Sundial"
+   ],
+   "Boss3": [
+    "Sundial"
+   ]
+  },
+  "spots": {
+   "pick:Catacombs|BP_GearCurrency_C_UAID_74563CBA697E87CB02_1387559780": [
+    "Crunia's Wings",
+    "Stopwatch"
+   ],
+   "pick:Volcano_GB|BP_GearCurrency_C_UAID_74563CBA697E619C02_1972871515": [
+    "Stopwatch"
+   ],
+   "pick:Catacombs|CofreSimple_C_UAID_74563CBA697E8BCB02_1308258561": [
+    "Crunia's Wings",
+    "Stopwatch"
+   ],
+   "pick:Catacombs|BP_GashaCoin_C_UAID_74563CBA697E42C602_1710219293": [
+    "Pendulum"
+   ],
+   "pick:Archipelagos|BP_GearCurrency_C_UAID_74563CBA697EF5A302_1144771924": [
+    "Hook"
+   ],
+   "pick:School_Rework|BP_MusicBox_C_UAID_74563CBA697E6CA602_1488023883": [
+    "Hook"
+   ],
+   "pick:Forest1|BP_MusicBox_C_UAID_74563CBA697EED9302_1636418967": [
+    "Pendulum"
+   ],
+   "pick:Forest1|BP_GashaCoin_C_UAID_74563CBA697EECA902_2086083393": [
+    "Sundial"
+   ],
+   "pick:Forest1|BP_GashaCoin_C_UAID_74563CBA697EC9CD02_2145767754": [
+    "Hook",
+    "Stopwatch"
+   ],
+   "pick:Forest4|BP_GearCurrency_C_UAID_74563CBA697E32C602_1591190956": [
+    "Sundial"
+   ],
+   "pick:Forest3|Cofre_C_UAID_74563CBA697E42EA02_2063507365": [
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697E1CD802_1802641415": [
+    "Stopwatch"
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697E67C802_1477999312": [
+    "Crunia's Wings"
+   ],
+   "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1258067034": [
+    "Crunia's Wings"
+   ],
+   "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1255241032": [
+    "Crunia's Wings"
+   ],
+   "pick:Forest4|BP_PendulumStikeLoot_C_UAID_74563CBA697E37C602_1651155814": [
+    "Hook"
+   ],
+   "pick:School1|BP_PendulumStikeLoot_C_UAID_74563CBA697E6CA602_1290999859": [
+    "Hook"
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1812178198": [
+    "Sundial"
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1695812197": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E88AA02_2048810008": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3EC602_1436025540": [
+    "Sundial"
+   ],
+   "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3FC602_1645398729": [
+    "Sundial"
+   ],
+   "pick:Canyon|BP_GearCurrency_C_UAID_74563CBA697E3CC602_1817518178": [
+    "Sundial"
+   ],
+   "pick:Canyon|BP_GearCurrency_C_UAID_74563CBA697E40C602_1111586910": [
+    "Sundial",
+    "Hook"
+   ],
+   "pick:Canyon|BP_MusicBox_C_UAID_74563CBA697E3CC602_1817521180": [
+    "Sundial"
+   ],
+   "pick:Canyon|BP_PendulumStikeLoot_C_UAID_74563CBA697E3FC602_1342462724": [
+    "Crunia's Wings",
+    "Sundial"
+   ],
+   "pick:Canyon|BP_RainbowInk_C_UAID_74563CBA697E3FC602_1996874733": [
+    "Sundial"
+   ],
+   "pick:Canyon|CofreSimple_C_UAID_74563CBA697E24C702_1838565842": [
+    "Hook",
+    "Time Bomb"
+   ],
+   "pick:Canyon|CofreSimple_C_UAID_74563CBA697E3FC602_1888549731": [
+    "Sundial"
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697E3CC602_1817508173": [
+    "Hook"
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697E3FC602_1583652727": [
+    "Sundial",
+    "Stopwatch"
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697EAA0B03_1890276071": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697EAD0B03_1187714403": [
+    "Sundial"
+   ],
+   "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E4BCF02_1335603416": [
+    "Hook"
+   ],
+   "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E6BA602_1929069636": [
+    "Hook"
+   ],
+   "pick:Library_GB|BP_GearCurrency_C_UAID_74563CBA697E6BA602_1577816635": [
+    "Hook"
+   ],
+   "pick:Library_GB|BP_MusicBox_C_UAID_74563CBA697E33A602_1689300936": [
+    "Hook"
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697E37A602_1390052497": [
+    "Hook"
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697EB4A702_1693550538": [
+    "Hook"
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697ECCD102_1555160137": [
+    "Hook"
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697E64FF02_1136562723": [
+    "Hook"
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697EB0A702_1671983280": [
+    "Hook",
+    "Stopwatch"
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697ECC0F03_1220998665": [
+    "Hook"
+   ],
+   "pick:Boss2|Cofre_C_UAID_74563CBA697EA8E002_1585356616": [
+    "Pendulum"
+   ],
+   "pick:MiniBoss4|CofreSimple_C_UAID_74563CBA697EABE002_1544173332": [
+    "Crunia's Wings"
+   ],
+   "pick:BurntForest_GB|BP_MusicBox_C_UAID_74563CBA697ED39402_2127926353": [
+    "Hook"
+   ],
+   "pick:BurntForest_GB|BP_GearCurrency_C_UAID_74563CBA697ED39402_2127933354": [
+    "Hook"
+   ],
+   "pick:BurntForest_GB|Cofre_C_UAID_74563CBA697ED39402_2127936357": [
+    "Hook"
+   ],
+   "pick:School1|BP_GashaCoin_C_UAID_74563CBA697E6CA602_1290995857": [
+    "Stopwatch",
+    "Hook"
+   ],
+   "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1243369918": [
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1248322920": [
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:School3|Cofre_C_UAID_CC28AA492A1CE1E902_2069031448": [
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:School3|BP_GashaCoin_C_UAID_74563CBA697E49CF02_1574446023": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_1119565293": [
+    [
+     "Sundial"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1356293188": [
+    [
+     "Sundial"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E87AA02_1119560291": [
+    [
+     "Pendulum",
+     "Sundial"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_UAID_74563CBA697E13A802_2082758968": [
+    "Hook",
+    "Pendulum",
+    "Sundial",
+    "Stopwatch"
+   ],
+   "pick:SkyPalace|BP_GashaCoin_C_UAID_74563CBA697E5EAE02_1250451076": [
+    "Stopwatch"
+   ],
+   "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1669088937": [
+    "Stopwatch"
+   ],
+   "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1890144943": [
+    "Sundial"
+   ],
+   "pick:Forest3|Cofre_C_UAID_74563CBA697E33AA02_1142862386": [
+    "Stopwatch"
+   ],
+   "pick:Forest3|BP_PendulumStikeLoot_C_UAID_74563CBA697EDEAB02_1901682860": [
+    "Stopwatch"
+   ],
+   "pick:Forest3|BP_GearCurrency_C_UAID_74563CBA697E957302_1996128338": [
+    "Crunia's Wings"
+   ],
+   "pick:Archipelagos|BP_GashaCoin_C_UAID_74563CBA697E04A802_1755762780": [
+    "Crunia's Wings"
+   ],
+   "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EB2C802_1096044612": [
+    "Crunia's Wings"
+   ],
+   "pick:Archipelagos|Cofre_C_4": [
+    "Hook"
+   ],
+   "pick:MiniBoss2|CofreSimple_C_UAID_74563CBA697EA7E002_2143391432": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_2078774310": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_2139968313": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254194493": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254196495": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E89AA02_1083745186": [
+    "Hook",
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E43EA02_1330587568": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E88AA02_1931120006": [
+    "Hook",
+    "Pendulum",
+    "Sundial"
+   ],
+   "pick:Forest4|BP_GearCurrency_C_UAID_74563CBA697E36C602_2018506388": [
+    "Hook"
+   ],
+   "pick:Forest4|BP_RainbowInk_C_UAID_74563CBA697E37C602_1851622818": [
+    "Hook"
+   ],
+   "pick:Forest4|BP_GashaCoin_C_UAID_74563CBA697E37C602_1411353567": [
+    "Hook"
+   ],
+   "pick:Forest4|Cofre_C_UAID_74563CBA697E32C602_1591184952": [
+    [
+     "Crunia's Wings"
+    ],
+    [
+     "Sundial"
+    ]
+   ],
+   "pick:Forest4|Cofre_C_UAID_CC28AA492A1CBEC202_1887830341": [
+    "Pendulum",
+    "Stopwatch"
+   ],
+   "pick:Forest2|BP_GashaCoin_C_UAID_74563CBA697E9DA302_2090442870": [
+    "Hook",
+    "Sundial"
+   ],
+   "pick:Forest2|BP_GearCurrency_C_UAID_74563CBA697E9CA302_1679772303": [
+    "Hook"
+   ],
+   "pick:Forest2|BP_RainbowInk_C_UAID_74563CBA697E9CA302_1679782310": [
+    "Hook"
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697E9CA302_1679765299": [
+    "Hook",
+    "Pendulum",
+    "Stopwatch"
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697EA15B02_1217285377": [
+    "Pendulum"
+   ],
+   "pick:School3|BP_GashaCoin_C_UAID_74563CBA697EB9A102_1401787169": [
+    "Pendulum"
+   ],
+   "pick:School3|Cofre_C_UAID_74563CBA697EA90B03_2133293789": [
+    "Hook"
+   ],
+   "pick:School_Rework|Cofre_C_UAID_74563CBA697E63FF02_2003383544": [
+    "Pendulum"
+   ]
+  },
+  "story": {
+   "unlock:UpCuco:3": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpCuco:2": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpCuco:1": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpCuco:0": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpMinutero:3": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpMinutero:2": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpMinutero:1": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpMinutero:0": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpGadgets:3": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpGadgets:2": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpGadgets:1": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpGadgets:0": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpHabilidades:3": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpHabilidades:2": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpHabilidades:1": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:UpHabilidades:0": {
+    "level": "TickTown",
+    "needs": [],
+    "_note": "Every upgrade after the first unlock comes from the Traveler's shop, only in Tick Town (user, 2026-12-20). Before this the spot had no level and counted as free from the start. Money isn't modelled."
+   },
+   "unlock:Habilidades:0": {
+    "level": "Caves_GB",
+    "needs": [],
+    "_note": "where the game gives the Hook (E_GetGrapple_C)"
+   },
+   "unlock:Habilidades:1": {
+    "level": "School_Rework",
+    "needs": [],
+    "_note": "Pendulum (E_GetPendulo_C)"
+   },
+   "unlock:Habilidades:2": {
+    "level": "Sky1",
+    "needs": [],
+    "_note": "Sundial (E_GetSundial_C)"
+   },
+   "unlock:Habilidades:3": {
+    "level": "Catacombs",
+    "needs": [],
+    "_note": "Crunia's Wings (E_GetAlas_C)"
+   },
+   "unlock:Gadgets:0": {
+    "level": "AncientTemple1_GB",
+    "needs": [],
+    "_note": "Chronoblast, the altar (BP_NuevoGadget_C) in Timeflux Channeler I (seen in a run, seed 571207744, 2026-12-18). Each Timeflux Channeler has one such altar: I Chronoblast, II Stopwatch, III Time Bomb, IV Starfall (user, 2026-12-20)."
+   },
+   "unlock:Gadgets:1": {
+    "level": "AncientTemple3",
+    "needs": [
+     "Pendulum",
+     "Hook"
+    ],
+    "_note": "Time Bomb, the altar in Timeflux Channeler III (user, 2026-12-20). Coming down from the exit, the fights before it need the Pendulum (user, seed 174, 2026-12-20). From the entrance it is not known yet, so it needs the Hook (up from the entrance) and the Pendulum (strict, to be asked)."
+   },
+   "unlock:Gadgets:3": {
+    "level": "AncientTemple4",
+    "needs": [
+     "Sundial"
+    ],
+    "_note": "Starfall, the altar in Timeflux Channeler IV (user, 2026-12-20). Needs the Sundial like the rest of the level (strict: where the altar sits isn't known)."
+   },
+   "unlock:Gadgets:2": {
+    "level": "AncientTemple2",
+    "needs": [],
+    "_note": "Stopwatch, the altar in Timeflux Channeler II (user, seed 372307231, 2026-12-20). It sits before the part that needs the Stopwatch, so it's free from the entrance (user, 2026-12-20). Before this the spot had no level: logic thought it was free from the start and the tracker listed it nowhere."
+   },
+   "count:PocionesMax:1": {
+    "level": "Boss3",
+    "needs": [
+     "Sundial"
+    ],
+    "_note": "The first Max Potion you find. Only two chests give one: Veiled Chambers (needs the Sundial, user, seed 372307231, 2026-12-20) and the Prison of the Beast (Guayota_GB, needs the Hook to arrive). Logic counts only the Veiled Chambers one, which is always enough; getting the other first still counts. Before this rule the spot had no level and logic thought it was free from the start."
+   }
+  },
+  "no_walk_back": {
+   "_help": "Arrival doors you can't simply walk back out of: leaving by them needs the door's own \"out\". Only the dead end check reads this.",
+   "Caves_GB|CavesStart": "Starstone Mines' entrance needs the Hook to leave by (user, 2026-12-22)."
+  },
+  "free_pads": {
+   "_help": "Levels whose teleport pad needs nothing to reach, though the level has a level_spots rule. Only the dead end check reads this.",
+   "Caves_GB": "Reachable without the Hook, before the Hook story spot (user, 2026-12-22)."
+  }
+ },
+ "evidence": {
+  "spots": {
+   "pick:School1|BP_GashaCoin_C_UAID_74563CBA697E6CA602_1290995857": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user, 2026-12-18",
+     "notes": [
+      "Out of bounds over the level, in around the left side of the Stopwatch area, then up to the coin without the Hook. No Stopwatch, Hook or Time Bomb used. Not easy."
+     ]
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Stopwatch",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-20",
+     "notes": [
+      "Stopwatch and tight movement, no Hook."
+     ]
+    }
+   ],
+   "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1243369918": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    }
+   ],
+   "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1248322920": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    }
+   ],
+   "pick:School3|Cofre_C_UAID_CC28AA492A1CE1E902_2069031448": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    }
+   ],
+   "pick:School3|BP_GashaCoin_C_UAID_74563CBA697E49CF02_1574446023": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_1119565293": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1356293188": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E87AA02_1119560291": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1890144943": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-19",
+     "notes": [
+      "Came into Royal Highroads from the top (the Auric Palace door) and got to the cogwheel without the Sundial, with made-up trick jumps; one jump needs the Pendulum. Barely possible, hard."
+     ]
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:MiniBoss2|CofreSimple_C_UAID_74563CBA697EA7E002_2143391432": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_2078774310": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_2139968313": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254194493": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254196495": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Chronoblast",
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E89AA02_1083745186": [
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E88AA02_1931120006": [
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1812178198": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School1|BP_PendulumStikeLoot_C_UAID_74563CBA697E6CA602_1290999859": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-20",
+     "notes": []
+    }
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697E43AA02_1669080932": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-20",
+     "notes": []
+    }
+   ],
+   "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E45AA02_1703444432": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E88AA02_2048810008": [
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:Forest3|BP_GearCurrency_C_UAID_74563CBA697E957302_1996128338": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user tracker marks, seed 372307231, 2026-12-20",
+     "notes": []
+    }
+   ],
+   "pick:Forest3|Cofre_C_UAID_74563CBA697E42EA02_2063507365": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user tracker marks, seed 372307231, 2026-12-20",
+     "notes": []
+    }
+   ],
+   "pick:Forest4|BP_GearCurrency_C_UAID_74563CBA697E32C602_1591190956": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 372307231, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_GashaCoin_C_UAID_74563CBA697EC9CD02_2145767754": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user tracker marks, seed 372307231, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_GashaCoin_C_UAID_74563CBA697EECA902_2086083393": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user tracker marks, seed 372307231, 2026-12-20",
+     "notes": []
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Volcano_GB|BP_MusicBox_C_UAID_74563CBA697E3A9902_1444179224": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|BP_GearCurrency_C_UAID_74563CBA697E3C9902_1386068975": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|CofreSimple_C_UAID_74563CBA697E01C902_1258790022": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|BP_GashaCoin_C_UAID_74563CBA697EBCC802_1810250833": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|BP_GearCurrency_C_UAID_74563CBA697E3A9902_1444176222": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|Cofre_C_UAID_74563CBA697E3A9902_1444166217": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|BP_GashaCoin_C_UAID_74563CBA697E3A9902_1444174221": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|Cofre_C_UAID_74563CBA697E3A9902_1710427462": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Volcano_GB|BP_RainbowInk_C_UAID_74563CBA697E3A9902_1444183226": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "No abilities or upgrades used (Time Bomb held for some, never used)."
+     ]
+    }
+   ],
+   "pick:Forest2|BP_GashaCoin_C_UAID_74563CBA697E9DA302_2090442870": [
+    {
+     "have": [
+      "Chronoblast",
+      "Pendulum"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:Forest2|BP_RainbowInk_C_UAID_74563CBA697E9CA302_1679782310": [
+    {
+     "have": [],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697E9CA302_1679765299": [
+    {
+     "have": [
+      "Chronoblast",
+      "Pendulum",
+      "Stopwatch"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_UAID_74563CBA697E13A802_2082758968": [
+    {
+     "have": [
+      "Pendulum",
+      "Stopwatch",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:School3|BP_GashaCoin_C_UAID_74563CBA697EB9A102_1401787169": [
+    {
+     "have": [],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:School3|Cofre_C_UAID_74563CBA697EA90B03_2133293789": [
+    {
+     "have": [
+      "Pendulum"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [],
+     "how": "extreme",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|Cofre_C_UAID_74563CBA697E63FF02_2003383544": [
+    {
+     "have": [],
+     "how": "glitch",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|BP_MusicBox_C_UAID_74563CBA697E6CA602_1488023883": [
+    {
+     "have": [],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_GearCurrency_C_UAID_74563CBA697E40C602_1111586910": [
+    {
+     "have": [
+      "Chronoblast",
+      "Time Bomb"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697EAA0B03_1890276071": [
+    {
+     "have": [
+      "Chronoblast",
+      "Time Bomb"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_GashaCoin_C_UAID_74563CBA697E5EAE02_1250451076": [
+    {
+     "have": [
+      "Sundial"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user tracker marks, seed 174, 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|CofreSimple_C_UAID_74563CBA697E6CA602_1488012876": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|BP_GearCurrency_C_UAID_74563CBA697E6CA602_1488016879": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|CofreSimple_C_UAID_D843AE1DF29F2FC702_2079315169": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:Habilidades:1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|Cofre_C_UAID_74563CBA697E106602_1498006035": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:Gadgets:0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpCuco:0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpMinutero:2": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:TickTown|BP_GashaCoin_C_UAID_74563CBA697E52CF02_1949108030": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:TickTown|BP_GashaCoin_C_UAID_74563CBA697E4ECF02_1567455088": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:TickTown|BP_MusicBox_C_UAID_74563CBA697E98CF02_2133588839": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:TickTown|BP_GashaCoin_C_UAID_74563CBA697E4ECF02_1780874091": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:TickTown|BP_GashaCoin_C_UAID_74563CBA697E52CF02_1211997027": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:AncientTemple3|BP_PendulumStikeLoot_C_UAID_74563CBA697EC57402_1298159547": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_GearCurrency_C_UAID_74563CBA697E33A602_1689293932": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_PendulumStikeLoot_C_UAID_74563CBA697E33A602_1689296933": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697E33A602_1689289929": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|Cofre_C_1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_RainbowInk_C_UAID_74563CBA697E33A602_1689303937": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:School_Rework|BP_PendulumStikeLoot_C_UAID_74563CBA697E6CA602_1488018880": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Volcano_GB|BP_PendulumStikeLoot_C_UAID_74563CBA697E3A9902_1444181225": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Volcano_GB|BP_PendulumStikeLoot_C_UAID_74563CBA697EA90B03_1600077691": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Volcano_GB|BP_PendulumStikeLoot_C_UAID_74563CBA697ECBCD02_1515998563": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|BP_RainbowInk_C_UAID_74563CBA697EF1A302_1311113188": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EF1A302_1311116190": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|BP_GashaCoin_C_UAID_74563CBA697EF1A302_1311099184": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_UAID_74563CBA697EA90B03_1915650762": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EF3A302_1479599548": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|BP_GearCurrency_C_UAID_74563CBA697E9FA302_1481916226": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|CofreSimple_C_UAID_74563CBA697E9FA302_1654031227": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|BP_GashaCoin_C_UAID_74563CBA697E9FA302_1905450229": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|BP_MusicBox_C_UAID_74563CBA697E9CA302_1679777307": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|BP_PendulumStikeLoot_C_UAID_74563CBA697EA35B02_2080308992": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697E9CA302_1679771301": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697EA15B02_1217285377": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697E63FF02_1787989537": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|Cofre_C_UAID_74563CBA697EA90B03_1115895654": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest2|CofreSimple_C_UAID_74563CBA697E9CA302_1679774304": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_GearCurrency_C_UAID_74563CBA697E87AA02_1119569296": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_MusicBox_C_UAID_74563CBA697E87AA02_1119575300": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E87AA02_1119571298": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Boss2|Cofre_C_UAID_74563CBA697EA8E002_1585356616": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpMinutero:0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpHabilidades:0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_RainbowInk_C_UAID_74563CBA697E3FC602_1996874733": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3FC602_1645398729": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697EAD0B03_1187714403": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_MusicBox_C_UAID_74563CBA697E3CC602_1817521180": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697E3FC602_1583652727": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|CofreSimple_C_UAID_74563CBA697E3FC602_1888549731": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_GearCurrency_C_UAID_74563CBA697E3CC602_1817518178": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3EC602_1436025540": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|CofreSimple_C_UAID_74563CBA697E3CC602_1817514175": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3CC602_1817515177": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_RainbowInk_C_UAID_74563CBA697E3CC602_1817526182": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|BP_PendulumStikeLoot_C_UAID_74563CBA697E3CC602_1817523181": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|Cofre_C_UAID_74563CBA697E3CC602_1817508173": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Canyon|CofreSimple_C_UAID_74563CBA697E24C702_1838565842": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Volcano_GB|BP_GearCurrency_C_UAID_74563CBA697E619C02_1972871515": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|Cofre_C_4": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Archipelagos|BP_GearCurrency_C_UAID_74563CBA697EF5A302_1144771924": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_MusicBox_C_UAID_74563CBA697E33A602_1689300936": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697E64FF02_1136562723": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E6BA602_1929069636": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E4BCF02_1335603416": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697EB4A702_1693550538": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|BP_GearCurrency_C_UAID_74563CBA697E6BA602_1577816635": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697EB0A702_1671983280": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697E37A602_1390052497": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|CofreSimple_C_UAID_74563CBA697ECCD102_1555160137": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Library_GB|Cofre_C_UAID_74563CBA697ECC0F03_1220998665": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_PendulumStikeLoot_C_UAID_74563CBA697ECF8F02_1776449061": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697EF29302_1940207660": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_GearCurrency_C_UAID_74563CBA697EEE9302_1416846285": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_8": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697EA50B03_1545961718": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697EAC0B03_1565510963": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_RainbowInk_C_UAID_74563CBA697E219B02_1449127178": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_PendulumStikeLoot_C_UAID_74563CBA697ECF8F02_1615771060": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_GearCurrency_C_UAID_74563CBA697EED9302_1388055635": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697E0CEA02_1245524284": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|BP_MusicBox_C_UAID_74563CBA697EED9302_1636418967": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697E62FF02_1947277141": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest1|CofreSimple_C_UAID_74563CBA697EF29302_1553765323": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_PendulumStikeLoot_C_UAID_74563CBA697EAA0B03_1645085054": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_PendulumStikeLoot_C_UAID_74563CBA697E34C602_1467331765": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_MusicBox_C_UAID_74563CBA697E32C602_1591195959": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|Cofre_C_UAID_74563CBA697E64FF02_1868701835": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|CofreSimple_C_UAID_74563CBA697E35C602_2022716197": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|Cofre_C_UAID_CC28AA492A1CBEC202_1887830341": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_RainbowInk_C_UAID_74563CBA697E32C602_1591201962": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|CofreSimple_C_UAID_74563CBA697E35C602_1292419193": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|Cofre_C_UAID_74563CBA697EA60B03_1369055045": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|CofreSimple_C_UAID_74563CBA697E36C602_1559500378": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_GashaCoin_C_UAID_74563CBA697E36C602_1244773377": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_GearCurrency_C_UAID_74563CBA697E36C602_2018506388": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_RainbowInk_C_UAID_74563CBA697E37C602_1851622818": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_PendulumStikeLoot_C_UAID_74563CBA697E37C602_1651155814": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Forest4|BP_GashaCoin_C_UAID_74563CBA697E37C602_1411353567": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697E43AA02_1669082934": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E43AA02_1669086936": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|BP_PendulumStikeLoot_C_UAID_74563CBA697E43AA02_1669090938": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|BP_MusicBox_C_UAID_74563CBA697E43AA02_1669093940": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697EA60B03_1227235033": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpCuco:3": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpHabilidades:3": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpCuco:2": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpMinutero:1": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "unlock:UpGadgets:1": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1695812197": [
+    {
+     "have": [
+      "Chronoblast",
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ],
+   "pick:SkyPalace|Cofre_C_UAID_74563CBA697E43EA02_1330587568": [
+    {
+     "have": [
+      "Pendulum",
+      "Sundial"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ]
+  },
+  "in": {
+   "SkyPalace|PuertaBoss3": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-18/19"
+    }
+   ],
+   "Volcano_GB|PuertaWrath": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "Between the Howling Geode door and Mount Cinder's teleport pad with no abilities."
+     ]
+    }
+   ],
+   "School_Rework|PuertaSchool1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 4,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple1_GB|PuertaForest1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple3|PuertaObservatory": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaUnderwater": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaForest3": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Library_GB|PuertaSchool": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 5,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest2|PuertaArchipelagos": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Observatory|PuertaAncientTemple": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Canyon|PuertaCatacombs": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 11,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest1|PuertaForest1": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 11,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "MiniBoss2|PuertaSchoolA": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest4|PuertaTickTown": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 17,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "extreme",
+     "n": 1,
+     "from": "user, 2026-12-22",
+     "notes": [
+      "From the Tick Town door to the teleport pad without the Sundial or the Hook"
+     ]
+    }
+   ],
+   "Wrath_GB|PuertaCaves": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Sky2|PuertaSky1": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 7,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ]
+  },
+  "out": {
+   "SkyPalace|PuertaBoss3": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user tracker marks, seed 571207744, 2026-12-18/19"
+    }
+   ],
+   "Volcano_GB|PuertaWrath": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "Between the Howling Geode door and Mount Cinder's teleport pad with no abilities."
+     ]
+    }
+   ],
+   "AncientTemple4|PuertaCanyon": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "oob",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "Timeflux Channeler IV without the Sundial: an out of bounds at the start of the level goes outside the map all the way to the finish.",
+      "Needs nothing but normal jumps; the Time Bomb isn't used (user, 2026-12-20)."
+     ]
+    }
+   ],
+   "AncientTemple3|PuertaObservatory": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 174, 2026-12-20",
+     "notes": [
+      "Timeflux Channeler III from the entrance to the exit without the Hook: only the Pendulum, hard tricks and a lot of patience."
+     ]
+    }
+   ],
+   "School_Rework|PuertaSadnessA": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple4|PuertaForest4": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple1_GB|PuertaBurntForest": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Desert|PuertaMiniboss4": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaVolcan": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple3|PuertaForest": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaUnderwater": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaForest3": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "TickTown|PuertaDesert": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Archipelagos|PuertaForest2": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest2|PuertaTickTown": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "SkyPalace|PuertaSky2": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Observatory|PuertaSky": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 2,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Canyon|PuertaAncientTemple4": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Library_GB|PuertaSentinel": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Catacombs|PuertaCanyon": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest1|PuertaTickTown": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "MiniBoss2|PuertaSchoolB": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Forest4|PuertaAncientTemple4": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "Wrath_GB|PuertaVolcan": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Stopwatch",
+      "Sundial",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    }
+   ],
+   "AncientTemple2|PuertaSchool": [
+    {
+     "have": [],
+     "how": "oob",
+     "n": 1,
+     "from": "user, 2026-12-21"
+    }
+   ]
+  }
+ }
+}
