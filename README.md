@@ -2,7 +2,7 @@
 
 A randomizer for Duskfade on Steam. Items, chests, cogwheels, Gasha coins, music boxes, level exits and (if you want) teleport pads are shuffled, all fixed by a seed number, so a friend with the same share code plays the same run. Every seed is checked so it can be finished with the options you picked.
 
-**This is an early test version.** It has been played start to finish, but you will find rough edges, and a seed can still expect something of you that it shouldn't. Reports of what went wrong are the most useful thing you can send right now (see below).
+**This is a beta.** It has been played start to finish, but you will find rough edges, and a seed can still expect something of you that it shouldn't. Reports of what went wrong are the most useful thing you can send right now (see below).
 
 ## Download and install
 
