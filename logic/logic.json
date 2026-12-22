@@ -1,7 +1,7 @@
 {
  "format": 1,
  "engine": 1,
- "version": 1,
+ "version": 2,
  "rules": {
   "unsafe_arrivals": {
    "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Kept on its normal pairing with Boss4|PuertaDesert, so you can only get to the arena from the Desert.",
@@ -40,6 +40,15 @@
    }
   },
   "doors": {
+   "Sky1|PuertaSky2": {
+    "in": [
+     "Sundial"
+    ],
+    "out": [
+     "Sundial"
+    ],
+    "_note": "Celestial Kingdom, Door to Royal Highroads: needs the Sundial to go through (user, seed 732751281, 2026-12-22). Arriving here is assumed to need it too (strict)."
+   },
    "School3|PuertaSchool2B": {
     "in": "never",
     "out": [
@@ -225,6 +234,31 @@
    ]
   },
   "spots": {
+   "pick:Sky1|BP_GashaCoin_C_UAID_74563CBA697E3AAA02_1950169418": [
+    [
+     "Hook"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:Sky1|BP_RainbowInk_C_UAID_74563CBA697E3AAA02_1950187424": [
+    [
+     "Hook"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:Desert|BP_GearCurrency_C_UAID_74563CBA697ED0C602_2013671246": [
+    "Pendulum"
+   ],
+   "pick:Caves_GB|BP_RainbowInk_C_UAID_74563CBA697EC49C02_1086981570": [
+    "Pendulum"
+   ],
+   "pick:Caves_GB|Cofre_C_UAID_74563CBA697E3AEA02_1740476142": [
+    "Stopwatch"
+   ],
    "pick:Catacombs|BP_GearCurrency_C_UAID_74563CBA697E87CB02_1387559780": [
     "Crunia's Wings",
     "Stopwatch"
@@ -263,6 +297,7 @@
     "Sundial"
    ],
    "pick:Sky1|Cofre_C_UAID_74563CBA697E1CD802_1802641415": [
+    "Pendulum",
     "Stopwatch"
    ],
    "pick:Sky2|Cofre_C_UAID_74563CBA697E67C802_1477999312": [
@@ -635,8 +670,15 @@
    },
    "unlock:Habilidades:2": {
     "level": "Sky1",
-    "needs": [],
-    "_note": "Sundial (E_GetSundial_C)"
+    "needs": [
+     [
+      "Hook"
+     ],
+     [
+      "Time Bomb"
+     ]
+    ],
+    "_note": "Sundial (E_GetSundial_C). Needs the Hook or the Time Bomb; meant to be done with the Hook and the Pendulum (user, seed 732751281, 2026-12-22)"
    },
    "unlock:Habilidades:3": {
     "level": "Catacombs",
@@ -747,6 +789,24 @@
      "how": "oob",
      "n": 1,
      "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "oob",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Get launched out of bounds by the chess pieces."
+     ]
     }
    ],
    "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1248322920": [
@@ -762,6 +822,24 @@
      "how": "oob",
      "n": 1,
      "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "oob",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Get launched out of bounds by the chess pieces."
+     ]
     }
    ],
    "pick:School3|Cofre_C_UAID_CC28AA492A1CE1E902_2069031448": [
@@ -777,6 +855,24 @@
      "how": "oob",
      "n": 1,
      "from": "user tracker marks, seed 571207744, 2026-12-19"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "oob",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Get launched out of bounds by the chess pieces."
+     ]
     }
    ],
    "pick:School3|BP_GashaCoin_C_UAID_74563CBA697E49CF02_1574446023": [
@@ -800,6 +896,24 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "oob",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Get launched out of bounds by the chess pieces."
+     ]
     }
    ],
    "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_1119565293": [
@@ -830,6 +944,23 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E89AA02_1356293188": [
@@ -891,6 +1022,23 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1890144943": [
@@ -926,6 +1074,22 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Marked normal with the Hook, coming in by the door to Celestial Kingdom. Counted as a trick because only the retry warp is sure to put you at that door."
+     ]
     }
    ],
    "pick:MiniBoss2|CofreSimple_C_UAID_74563CBA697EA7E002_2143391432": [
@@ -982,6 +1146,23 @@
      "how": "trick",
      "n": 1,
      "from": "user, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E87AA02_2139968313": [
@@ -1006,6 +1187,23 @@
      "how": "trick",
      "n": 1,
      "from": "user, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254194493": [
@@ -1031,6 +1229,23 @@
      "how": "trick",
      "n": 1,
      "from": "user, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E88AA02_1254196495": [
@@ -1057,6 +1272,23 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|CofreSimple_C_UAID_74563CBA697E89AA02_1083745186": [
@@ -1142,6 +1374,20 @@
      "n": 1,
      "from": "user tracker marks, seed 571207744, 2026-12-20",
      "notes": []
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E45AA02_1703444432": [
@@ -1176,6 +1422,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|BP_PendulumStikeLoot_C_UAID_74563CBA697E88AA02_2048810008": [
@@ -1477,6 +1737,19 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Forest2|BP_RainbowInk_C_UAID_74563CBA697E9CA302_1679782310": [
@@ -1574,6 +1847,20 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|Cofre_C_UAID_74563CBA697EAA0B03_1890276071": [
@@ -1585,6 +1872,20 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:SkyPalace|BP_GashaCoin_C_UAID_74563CBA697E5EAE02_1250451076": [
@@ -1595,6 +1896,23 @@
      "how": "oob",
      "n": 1,
      "from": "user tracker marks, seed 174, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:School_Rework|CofreSimple_C_UAID_74563CBA697E6CA602_1488012876": [
@@ -2328,6 +2646,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3FC602_1645398729": [
@@ -2346,6 +2678,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|Cofre_C_UAID_74563CBA697EAD0B03_1187714403": [
@@ -2364,6 +2710,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|BP_MusicBox_C_UAID_74563CBA697E3CC602_1817521180": [
@@ -2382,6 +2742,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|Cofre_C_UAID_74563CBA697E3FC602_1583652727": [
@@ -2418,6 +2792,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|BP_GearCurrency_C_UAID_74563CBA697E3CC602_1817518178": [
@@ -2436,6 +2824,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|BP_GashaCoin_C_UAID_74563CBA697E3EC602_1436025540": [
@@ -2454,6 +2856,21 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Canyon|CofreSimple_C_UAID_74563CBA697E3CC602_1817514175": [
@@ -2565,6 +2982,19 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Volcano_GB|BP_GearCurrency_C_UAID_74563CBA697E619C02_1972871515": [
@@ -3363,6 +3793,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E43AA02_1669086936": [
@@ -3382,6 +3826,19 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|BP_PendulumStikeLoot_C_UAID_74563CBA697E43AA02_1669090938": [
@@ -3401,6 +3858,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|BP_MusicBox_C_UAID_74563CBA697E43AA02_1669093940": [
@@ -3420,6 +3891,20 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "pick:Sky2|Cofre_C_UAID_74563CBA697EA60B03_1227235033": [
@@ -3439,6 +3924,23 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "unlock:UpCuco:3": [
@@ -3557,6 +4059,237 @@
      "how": "trick",
      "n": 1,
      "from": "user, 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky1|BP_RainbowInk_C_UAID_74563CBA697E3AAA02_1950187424": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky1|BP_GashaCoin_C_UAID_74563CBA697E3AAA02_1950169418": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697E1CD802_1802641415": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1255241032": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697E67C802_1477999312": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1258067034": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky2|Cofre_C_UAID_74563CBA697EAD0B03_1099162401": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Sky2|BP_RainbowInk_C_UAID_74563CBA697E43AA02_1669097942": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
+    }
+   ],
+   "pick:Caves_GB|CofreSimple_C_UAID_74563CBA697E099802_2032748673": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "extreme",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22"
+    }
+   ],
+   "pick:Caves_GB|BP_RainbowInk_C_UAID_74563CBA697E0B9802_1307925112": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22"
+    }
+   ],
+   "pick:Caves_GB|BP_MusicBox_C_UAID_74563CBA697E0B9802_1307919111": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "extreme",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22"
     }
    ]
   },
@@ -3574,6 +4307,23 @@
      "how": "trick",
      "n": 1,
      "from": "user tracker marks, seed 571207744, 2026-12-18/19"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22"
     }
    ],
    "Volcano_GB|PuertaWrath": [
@@ -3847,6 +4597,40 @@
      "how": "normal",
      "n": 7,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "The level played from this door without the Sundial."
+     ]
+    }
+   ],
+   "School3|PuertaSadnessB": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Arrived here with nothing and got to Gasha coin 2 (known as a trick with nothing)."
+     ]
     }
    ]
   },
@@ -4267,6 +5051,26 @@
      "how": "oob",
      "n": 1,
      "from": "user, 2026-12-21"
+    }
+   ],
+   "School3|PuertaLibrary": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "oob",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-22",
+     "notes": [
+      "Get launched out of bounds by the chess pieces."
+     ]
     }
    ]
   }
