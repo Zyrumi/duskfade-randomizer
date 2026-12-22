@@ -6,15 +6,17 @@ A randomizer for Duskfade on Steam. Items, chests, cogwheels, Gasha coins, music
 
 ## Download and install
 
-Get the latest zip from [Releases](../../releases). Unzip it somewhere outside the game folder, close Duskfade, and run Setup.exe. Setup finds the game through Steam and puts everything in place: the UE4SS mod loader, the randomizer mod and its helper, plus a "Duskfade Randomizer" shortcut on your desktop and in the Start menu. You don't need Python or anything else.
+Get the latest zip from [Releases](../../releases). Unzip it somewhere outside the game folder, close Duskfade, and run Setup.exe. Setup's window shows what it will put in the game folder (the UE4SS mod loader, the randomizer mod and its program) and the Duskfade folder it found through Steam, which you can change, and lets you pick the desktop and Start menu shortcuts. Nothing is written until you press Install. It ends with how to start your first seed. You don't need Python or anything else.
 
-Windows may say it protected your PC, because the files are not signed. Pick "More info" and then "Run anyway". To update, download the newer zip and run Setup again; your seeds are kept.
+Windows may say it protected your PC, because the files are not signed. Pick "More info" and then "Run anyway". To update, download the newer zip, run Setup again and press Update; your seeds are kept.
+
+To uninstall, pick "Uninstall Duskfade Randomizer" in the Start menu (or Remove in Setup). It keeps your seeds unless you tick a box, keeps UE4SS if other mods use it, and never touches your normal saves.
 
 ## Playing
 
 Start the game with the Duskfade Randomizer shortcut. The first time, open Randomizer on the main menu, pick your options and choose Start new seed, then go back, pick Play and start a New Game in one of the seed's three save slots. Your normal saves are never touched while a seed is on, and starting Duskfade from Steam as usual plays the normal game.
 
-The tracker (its own Start menu shortcut) lists the spots you can reach, level by level, and updates while you play. The README.txt inside the zip explains every option, the shop, the tracker and how to uninstall.
+The tracker (its own Start menu shortcut) lists the spots you can reach, level by level, and updates while you play. The README.txt inside the zip explains every option, the shop and the tracker.
 
 ## Reporting a problem
 
