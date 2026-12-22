@@ -18,6 +18,10 @@ Start the game with the Duskfade Randomizer shortcut. The first time, open Rando
 
 The tracker (its own Start menu shortcut) lists the spots you can reach, level by level, and updates while you play. The README.txt inside the zip explains every option, the shop and the tracker.
 
+The logic (what you need to reach each spot and door) gets better as players report things. Pick Update logic on the Randomizer page to get the newest without downloading the randomizer again. Seeds you already have keep the logic they were made with. A share code only works when both players have the same version and the same logic.
+
+Duskfade can also be played in an [Archipelago](https://archipelago.gg) multiworld. Get duskfade.apworld from the same release, add it to Archipelago 0.6.8 or newer, and connect from the Randomizer page. The README.txt has the steps.
+
 ## Reporting a problem
 
 Open an [issue](../../issues/new/choose) and pick the kind that fits. These help the most:
