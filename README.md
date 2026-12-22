@@ -1,4 +1,4 @@
-# Duskfade Randomizer
+<p align="center"><img src="assets/logo.png" alt="Duskfade Randomizer by Zyrumi" width="600"></p>
 
 A randomizer for Duskfade on Steam. Items, chests, cogwheels, Gasha coins, music boxes, level exits and (if you want) teleport pads are shuffled, all fixed by a seed number, so a friend with the same share code plays the same run. Every seed is checked so it can be finished with the options you picked.
 
