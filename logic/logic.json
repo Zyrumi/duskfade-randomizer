@@ -1,11 +1,11 @@
 {
  "format": 1,
  "engine": 1,
- "version": 2,
+ "version": 3,
  "rules": {
   "unsafe_arrivals": {
-   "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Kept on its normal pairing with Boss4|PuertaDesert, so you can only get to the arena from the Desert.",
-   "Boss4|PuertaBoss4": "inside Wilhelm's arena: the fight starts and locks you in, Retry puts you back here, and it needs every ability (seed 666, 2026-12-17). Kept on its normal pairing with the Time Anchor room (AnclaBoss4), so the arena is only entered from the Desert, the normal way."
+   "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Never an arrival in seeds without Chronos Aeternum: a door leading here puts you at the Desert's entrance (entrances.MOVED_ARRIVALS, user, 2026-12-23). With Extreme logic (and in older seeds) it keeps its normal pairing with Boss4|PuertaDesert.",
+   "Boss4|PuertaBoss4": "inside Wilhelm's arena: the fight starts and locks you in, Retry puts you back here, and it needs every ability (seed 666, 2026-12-17). Kept on its normal pairing with the Time Anchor room (AnclaBoss4), so the arena is only entered from the Desert, the normal way. Only matters with Extreme logic and in older seeds: Chronos Aeternum is left out of every other shuffled seed (user, 2026-12-23)."
   },
   "trap_arrivals": {
    "Caves_GB|CavesStart": {
@@ -40,14 +40,25 @@
    }
   },
   "doors": {
+   "Wrath_GB|PuertaVolcan": {
+    "in": [
+     "Hook"
+    ],
+    "out": [
+     "Hook"
+    ],
+    "_note": "Howling Geode, Door to Mount Cinder: from the entrance the boss is in between, and it needs the Hook. A tricky jump skips the boss with no abilities (trick, evidence) (user, 2026-12-23). The other way has been walked with nothing too (user's log); assumed to be the same jump (strict)."
+   },
    "Sky1|PuertaSky2": {
     "in": [
      "Sundial"
     ],
     "out": [
+     "Hook",
+     "Pendulum",
      "Sundial"
     ],
-    "_note": "Celestial Kingdom, Door to Royal Highroads: needs the Sundial to go through (user, seed 732751281, 2026-12-22). Arriving here is assumed to need it too (strict)."
+    "_note": "Celestial Kingdom, Door to Royal Highroads: needs the Sundial to go through (user, seed 732751281, 2026-12-22), and it sits past checks meant for the Hook and the Pendulum too, so it needs all three (strict, 2026-12-23). With only the Hook and the Wings it can be reached, but that is extreme (evidence) (user, 2026-12-23). Arriving here is assumed to need the Sundial (strict)."
    },
    "School3|PuertaSchool2B": {
     "in": "never",
@@ -62,7 +73,11 @@
      "Sundial",
      "Hook"
     ],
-    "_note": "Royal Highroads from Celestial Kingdom: marked a dead end in seed 571207744 (no Sundial yet). The level can't be moved around without the Sundial and the Hook (level rule), so arriving here needs both; the retry warp still gets you on with Tricks. Not sure yet, to be checked (user, 2026-12-20)."
+    "out": [
+     "Sundial",
+     "Hook"
+    ],
+    "_note": "Royal Highroads from Celestial Kingdom: marked a dead end in seed 571207744 (no Sundial yet). The level can't be moved around without the Sundial and the Hook (level rule), so arriving here needs both; the retry warp still gets you on with Tricks. Not sure yet, to be checked (user, 2026-12-20). Crossing the level from Auric Palace to this door needs the same (it had no rule, so it counted as free until 2026-12-23); the retry warp puts you right at it (trick, evidence)."
    },
    "School1|PuertaSchool2": {
     "in": [
@@ -82,6 +97,15 @@
      "Hook"
     ],
     "_note": "The boss door is past the first hook point; the Desert can only be crossed with the Hook (user, 2026-12-19)."
+   },
+   "Boss4|PuertaBoss4": {
+    "out": [
+     "Hook",
+     "Pendulum",
+     "Sundial",
+     "Crunia's Wings"
+    ],
+    "_note": "Chronos Aeternum: on to the Time Anchor you have to beat Wilhelm, meant to be done with all four abilities. Getting to the fight normally needs the Sundial, or a retry warp. With only the Hook and the Wings it can be done, but it's extreme (evidence) (user, seed 732751281, 2026-12-23)."
    },
    "Caves_GB|CavesStart": {
     "out": [
@@ -120,7 +144,13 @@
     "_note": "Blocked for now until the Hook. Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19)."
    },
    "Archipelagos|PuertaAncientTemple": {
-    "_note": "Lantern Port, Door to Timeflux Channeler II. Was marked behind a Stopwatch rock (seed 571207744); the Stopwatch never blocks progress outside Timeflux Channeler II (user, 2026-12-21), so no requirement."
+    "in": [
+     "Hook"
+    ],
+    "out": [
+     "Hook"
+    ],
+    "_note": "Lantern Port, Door to Timeflux Channeler II: past the Hook section from the start of the level. Without the Hook the water dive glitch gets you there (evidence); arriving here, only the retry warp gets you to the start of the level (user, 2026-12-23). The Stopwatch rock doesn't matter: the Stopwatch never blocks progress outside Timeflux Channeler II (user, 2026-12-21)."
    },
    "Forest1|PuertaForest1": {
     "in": [
@@ -129,7 +159,7 @@
     "out": [
      "Sundial"
     ],
-    "_note": "Blocked for now until the Sundial. Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19)."
+    "_note": "Blocked for now until the Sundial. Arriving here is assumed to need it too (strict). (user tracker marks, seed 571207744, 2026-12-18/19). Without the Sundial it can be done both ways (trick, evidence; seeds 372307231 and 571207744)."
    },
    "SkyPalace|PuertaBoss3": {
     "in": [
@@ -234,6 +264,155 @@
    ]
   },
   "spots": {
+   "pick:Catacombs|BP_MusicBox_C_UAID_74563CBA697E41C602_1703839112": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|BP_GashaCoin_C_UAID_74563CBA697E42C602_1983217295": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|Cofre_C_UAID_74563CBA697EAD0B03_1286358420": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|Cofre_C_UAID_74563CBA697E41C602_1703832107": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|CofreSimple_C_UAID_74563CBA697EA7F002_1749708345": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|CofreSimple_C_UAID_74563CBA697EA7F002_1746048343": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|BP_RainbowInk_C_UAID_74563CBA697E42C602_1934579294": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|BP_RainbowInk_C_UAID_74563CBA697E41C602_1703844115": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Catacombs|BP_GearCurrency_C_UAID_74563CBA697E41C602_1703836110": [
+    [
+     "Sundial"
+    ],
+    [
+     "Hook",
+     "Crunia's Wings"
+    ]
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_4": [
+    "Hook"
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_2": [
+    "Hook"
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_0": [
+    "Hook"
+   ],
+   "pick:Archipelagos|BP_RainbowInk_C_UAID_74563CBA697E91A502_1959412330": [
+    "Hook"
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697EA50B03_1908795821": [
+    "Hook"
+   ],
+   "pick:Archipelagos|BP_MusicBox_C_UAID_74563CBA697EF1A302_1311111187": [
+    "Hook"
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697EAC0B03_1934749171": [
+    "Hook"
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697E42EA02_1596685351": [
+    "Hook"
+   ],
+   "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EF5A302_1075574923": [
+    "Hook"
+   ],
+   "pick:Wrath_GB|CofreSimple_C_UAID_74563CBA697EA4E002_1857352118": [
+    "Hook"
+   ],
+   "pick:Sky1|BP_GearCurrency_C_UAID_74563CBA697E3AAA02_1950178419": [
+    [
+     "Hook"
+    ],
+    [
+     "Time Bomb"
+    ]
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697EAC0B03_2066052178": [
+    "Hook"
+   ],
+   "pick:Sky1|Cofre_C_0": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Sky1|BP_GashaCoin_C_UAID_74563CBA697E3DAA02_1088594957": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Sky1|BP_MusicBox_C_UAID_74563CBA697E3AAA02_1950185423": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697EAA0B03_1415043012": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Sky1|BP_GearCurrency_C_UAID_74563CBA697E3DAA02_1374401959": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Sky1|BP_PendulumStikeLoot_C_UAID_74563CBA697E038202_1474789398": [
+    "Hook",
+    "Pendulum"
+   ],
+   "pick:Forest1|Cofre_C_UAID_74563CBA697E0CEA02_1245524284": [
+    "Sundial"
+   ],
    "pick:Sky1|BP_GashaCoin_C_UAID_74563CBA697E3AAA02_1950169418": [
     [
      "Hook"
@@ -682,8 +861,16 @@
    },
    "unlock:Habilidades:3": {
     "level": "Catacombs",
-    "needs": [],
-    "_note": "Crunia's Wings (E_GetAlas_C)"
+    "needs": [
+     [
+      "Sundial"
+     ],
+     [
+      "Hook",
+      "Crunia's Wings"
+     ]
+    ],
+    "_note": "Crunia's Wings (E_GetAlas_C). At the end of the level, past every check but the Stopwatch ones, so the same as those (user, 2026-12-23)."
    },
    "unlock:Gadgets:0": {
     "level": "AncientTemple1_GB",
@@ -3432,6 +3619,21 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jump."
+     ]
     }
    ],
    "pick:Forest1|BP_MusicBox_C_UAID_74563CBA697EED9302_1636418967": [
@@ -4291,6 +4493,679 @@
      "n": 1,
      "from": "user, seed 897252997, 2026-12-22"
     }
+   ],
+   "pick:Sky1|CofreSimple_C_UAID_74563CBA697EA9E002_1712280873": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seeds 372307231 and 732751281",
+     "notes": [
+      "Right inside the entrance, found within a minute of arriving in both runs. Before the Sundial in the normal game."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_PendulumStikeLoot_C_UAID_74563CBA697E64FF02_1511368786": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seeds 372307231 and 732751281",
+     "notes": [
+      "Right inside the entrance. Before the Sundial in the normal game."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_GearCurrency_C_UAID_74563CBA697E3AAA02_1950178419": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Before the Sundial in the normal game."
+     ]
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Before the Sundial in the normal game."
+     ]
+    }
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697EAC0B03_2066052178": [
+    {
+     "have": [
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Before the Sundial in the normal game."
+     ]
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Time Bomb",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23"
+    }
+   ],
+   "pick:Sky1|Cofre_C_0": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jumps and wing stalls."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_MusicBox_C_UAID_74563CBA697E3AAA02_1950185423": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jumps and wing stalls."
+     ]
+    }
+   ],
+   "pick:Sky1|Cofre_C_UAID_74563CBA697EAA0B03_1415043012": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jumps and wing stalls."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_GearCurrency_C_UAID_74563CBA697E3DAA02_1374401959": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jumps and wing stalls."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_GashaCoin_C_UAID_74563CBA697E3DAA02_1088594957": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "glitch",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Slope jumps and wing stalls."
+     ]
+    }
+   ],
+   "pick:Sky1|BP_PendulumStikeLoot_C_UAID_74563CBA697E038202_1474789398": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23"
+    }
+   ],
+   "pick:AnclaBoss4|Cofre_C_UAID_74563CBA697EACE002_1270525550": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, 2026-12-23"
+    }
+   ],
+   "pick:AnclaBoss4|BP_GashaCoin_C_1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, 2026-12-23"
+    }
+   ],
+   "pick:Caves_GB|Cofre_C_0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22",
+     "notes": [
+      "Before the Hook story spot."
+     ]
+    }
+   ],
+   "pick:Caves_GB|BP_GearCurrency_C_UAID_74563CBA697E0A9802_1472610494": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22",
+     "notes": [
+      "Before the Hook story spot."
+     ]
+    }
+   ],
+   "pick:Caves_GB|BP_PendulumStikeLoot_C_0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22",
+     "notes": [
+      "Before the Hook story spot."
+     ]
+    }
+   ],
+   "pick:Caves_GB|BP_PendulumStikeLoot_C_1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22",
+     "notes": [
+      "Before the Hook story spot."
+     ]
+    }
+   ],
+   "pick:Caves_GB|BP_RainbowInk_C_UAID_74563CBA697EC49C02_1086981570": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "normal",
+     "n": 1,
+     "from": "user, seed 897252997, 2026-12-22",
+     "notes": [
+      "Before the Hook story spot."
+     ]
+    }
+   ],
+   "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EF5A302_1075574923": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697E42EA02_1596685351": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697EAC0B03_1934749171": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|BP_MusicBox_C_UAID_74563CBA697EF1A302_1311111187": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|Cofre_C_UAID_74563CBA697EA50B03_1908795821": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|BP_RainbowInk_C_UAID_74563CBA697E91A502_1959412330": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_0": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_2": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Archipelagos|BP_PendulumStikeLoot_C_4": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive: run underneath the water and come up past the Hook section."
+     ]
+    }
+   ],
+   "pick:Catacombs|BP_GearCurrency_C_UAID_74563CBA697E41C602_1703836110": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|BP_RainbowInk_C_UAID_74563CBA697E41C602_1703844115": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|BP_RainbowInk_C_UAID_74563CBA697E42C602_1934579294": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|CofreSimple_C_UAID_74563CBA697EA7F002_1746048343": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|CofreSimple_C_UAID_74563CBA697EA7F002_1749708345": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|Cofre_C_UAID_74563CBA697E41C602_1703832107": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|Cofre_C_UAID_74563CBA697EAD0B03_1286358420": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|BP_GashaCoin_C_UAID_74563CBA697E42C602_1983217295": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "pick:Catacombs|BP_MusicBox_C_UAID_74563CBA697E41C602_1703839112": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
+   ],
+   "unlock:Habilidades:3": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "The user thinks most of the level can be done like this, perhaps with tricks."
+     ]
+    }
    ]
   },
   "in": {
@@ -4506,6 +5381,21 @@
      "how": "normal",
      "n": 11,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 372307231, 2026-12-19",
+     "notes": [
+      "Four checks within three minutes of arriving here with nothing; chest 3 by a slope jump."
+     ]
     }
    ],
    "MiniBoss2|PuertaSchoolA": [
@@ -4631,6 +5521,20 @@
      "notes": [
       "Arrived here with nothing and got to Gasha coin 2 (known as a trick with nothing)."
      ]
+    }
+   ],
+   "Wrath_GB|PuertaVolcan": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user log, 2026-12"
     }
    ]
   },
@@ -5043,6 +5947,21 @@
      "how": "normal",
      "n": 1,
      "from": "seed 174 evidence log (agrees with the rules), 2026-12-21"
+    },
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "A tricky jump skips the boss."
+     ]
     }
    ],
    "AncientTemple2|PuertaSchool": [
@@ -5070,6 +5989,96 @@
      "from": "user, seed 732751281, 2026-12-22",
      "notes": [
       "Get launched out of bounds by the chess pieces."
+     ]
+    }
+   ],
+   "Boss4|PuertaBoss4": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "extreme",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Wilhelm beaten with only the Hook and the Wings. To the fight by retry warp."
+     ]
+    }
+   ],
+   "Sky1|PuertaSky2": [
+    {
+     "have": [
+      "Crunia's Wings",
+      "Double Jump",
+      "Hook",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": [
+      "trick",
+      "extreme"
+     ],
+     "n": 1,
+     "from": "user, seed 732751281, 2026-12-23",
+     "notes": [
+      "Up through Celestial Kingdom to the upper door without the Sundial: the Hook, the Wings and a huge amount of slope jumps and wing stalls (took 1 to 2 hours)."
+     ]
+    }
+   ],
+   "Forest1|PuertaForest1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Pendulum",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, seed 571207744, 2026-12-19"
+    }
+   ],
+   "Sky2|PuertaSky1": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "trick",
+     "n": 1,
+     "from": "user, 2026-12-19",
+     "notes": [
+      "The retry warp puts you at this door."
+     ]
+    }
+   ],
+   "Archipelagos|PuertaAncientTemple": [
+    {
+     "have": [
+      "Double Jump",
+      "Ledge Grab",
+      "Long Jump",
+      "Roll",
+      "Wall Jump"
+     ],
+     "how": "glitch",
+     "n": 1,
+     "from": "user, 2026-12-23",
+     "notes": [
+      "Water dive."
      ]
     }
    ]
