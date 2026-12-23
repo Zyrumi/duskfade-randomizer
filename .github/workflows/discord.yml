@@ -1,0 +1,40 @@
+# Posts in the Discord channel when a release is published.
+# The channel's webhook address is the repository secret DISCORD_WEBHOOK (Settings > Secrets and variables > Actions).
+# To post one by hand: Actions > Announce release on Discord > Run workflow.
+name: Announce release on Discord
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v0.5.0-beta (empty = the newest)
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    env:
+      WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+    steps:
+      - name: Post the message
+        shell: bash
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "::warning::No DISCORD_WEBHOOK secret yet, nothing was posted."
+            exit 0
+          fi
+          if [ -z "$TAG" ]; then
+            TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName')
+          fi
+          gh release view "$TAG" --json name,url --jq \
+            '{content: "**Duskfade Randomizer \(.name) is out!**\nDownload and what'"'"'s new: \(.url)\n\nActive seeds and multiworlds stay on the logic they were made with, so it is safe to update in the middle of a run.", allowed_mentions: {parse: []}}' > message.json
+          cat message.json
+          curl --fail-with-body --silent --show-error -H "Content-Type: application/json" --data @message.json "$WEBHOOK"
