@@ -16,6 +16,8 @@ To uninstall, pick "Uninstall Duskfade Randomizer" in the Start menu (or Remove 
 
 Start the game with the Duskfade Randomizer shortcut. The first time, open Randomizer on the main menu, pick your options and choose Start new seed, then go back, pick Play and start a New Game in one of the seed's three save slots. Your normal saves are never touched while a seed is on, and starting Duskfade from Steam as usual plays the normal game.
 
+Press M in the game for a map of the area you are in, with you, the path you walked and the spots you haven't found yet. The pause menu's TRICKS button shows how to do the movement tricks, each with a short clip.
+
 The tracker (its own Start menu shortcut) lists the spots you can reach, level by level, and updates while you play. The README.txt inside the zip explains every option, the shop and the tracker.
 
 The logic (what you need to reach each spot and door) gets better as players report things. Pick Update logic on the Randomizer page to get the newest without downloading the randomizer again. Seeds you already have keep the logic they were made with. A share code only works when both players have the same version and the same logic.
