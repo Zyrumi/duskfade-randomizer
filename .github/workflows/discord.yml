@@ -1,4 +1,4 @@
-# Posts in the Discord channel when a release is published.
+# Posts in the Discord channel when a bigger release is published: a version ending in .0, like 0.7.0. Small fixes like 0.6.2 stay quiet.
 # The channel's webhook address is the repository secret DISCORD_WEBHOOK (Settings > Secrets and variables > Actions).
 # To post one by hand: Actions > Announce release on Discord > Run workflow.
 name: Announce release on Discord
@@ -17,6 +17,7 @@ permissions:
 
 jobs:
   announce:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.release.tag_name, '.0-') || endsWith(github.event.release.tag_name, '.0')
     runs-on: ubuntu-latest
     env:
       WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
