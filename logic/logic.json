@@ -1,7 +1,7 @@
 {
  "format": 1,
  "engine": 2,
- "version": 5,
+ "version": 6,
  "rules": {
   "unsafe_arrivals": {
    "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Never an arrival in seeds without Chronos Aeternum: a door leading here puts you at the Desert's entrance (entrances.MOVED_ARRIVALS, user, 2026-12-23). With Extreme logic (and in older seeds) it keeps its normal pairing with Boss4|PuertaDesert.",
@@ -3878,10 +3878,10 @@
       ]
      ],
      "pick:Forest4|Cofre_C_UAID_74563CBA697E32C602_1591184952": [
-      "F",
+      "B",
       [
        [
-        "normal",
+        "intended",
         "Crunia's Wings"
        ]
       ]
@@ -3986,16 +3986,6 @@
       ]
      ],
      [
-      "B",
-      "F",
-      [
-       [
-        "intended",
-        "Crunia's Wings"
-       ]
-      ]
-     ],
-     [
       "C",
       "B",
       [
@@ -4084,15 +4074,6 @@
      [
       "E",
       "G",
-      [
-       [
-        "intended"
-       ]
-      ]
-     ],
-     [
-      "F",
-      "B",
       [
        [
         "intended"
@@ -4252,6 +4233,12 @@
        [
         "intended",
         "Hook"
+       ],
+       [
+        [
+         "trick",
+         "extreme"
+        ]
        ]
       ]
      ],
@@ -4354,6 +4341,13 @@
        [
         "trick",
         "Hook"
+       ],
+       [
+        [
+         "trick",
+         "extreme"
+        ],
+        "Pendulum"
        ]
       ]
      ],
@@ -5925,6 +5919,9 @@
        [
         "trick",
         "Crunia's Wings"
+       ],
+       [
+        "trick"
        ]
       ]
      ],
@@ -6249,10 +6246,7 @@
         "Time Bomb"
        ],
        [
-        [
-         "trick",
-         "extreme"
-        ]
+        "trick"
        ]
       ]
      ],
@@ -6317,6 +6311,19 @@
       ]
      ],
      [
+      "F",
+      "H",
+      [
+       [
+        [
+         "trick",
+         "extreme"
+        ],
+        "Time Bomb"
+       ]
+      ]
+     ],
+     [
       "G",
       "E",
       [
@@ -6339,6 +6346,18 @@
       [
        [
         "intended"
+       ]
+      ]
+     ],
+     [
+      "H",
+      "F",
+      [
+       [
+        [
+         "trick",
+         "extreme"
+        ]
        ]
       ]
      ],
