@@ -1,7 +1,7 @@
 {
  "format": 1,
  "engine": 2,
- "version": 4,
+ "version": 5,
  "rules": {
   "unsafe_arrivals": {
    "Desert|PuertaBoss4": "where you land coming back from the Desert boss; an endless fall into the void unless you have walked the Desert to the boss door first (seen arriving from a shuffled exit and from the arena's own exit, seed 666, 2026-12-17). Never an arrival in seeds without Chronos Aeternum: a door leading here puts you at the Desert's entrance (entrances.MOVED_ARRIVALS, user, 2026-12-23). With Extreme logic (and in older seeds) it keeps its normal pairing with Boss4|PuertaDesert.",
@@ -917,7 +917,7 @@
    ]
   },
   "casual": {
-   "ready": false,
+   "ready": true,
    "_help": "Read only with Logic: casual (logic.casual_rules). Only what the user has confirmed for a casual player is written here; player reports don't count. spots = what a spot needs. A spot that isn't listed is not checked yet and needs every ability and gadget, so nothing a seed needs is ever there. kit = abilities the normal game has given you when you get to a level, after = the one it gives you in it: used only for getting through a level the way the normal game sends you, to its pad and its story items, never for other checks. doors and pads replace that. shop = every row of the Traveler's shop. ready = false: Casual isn't offered and seeds don't use it, until enough of the first areas is confirmed.",
    "kit": {
     "Forest1": [],
@@ -2317,6 +2317,19 @@
        ],
        [
         "intended",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "F",
+      [
+       [
+        "glitch"
+       ],
+       [
+        "intended",
         "Pendulum",
         "Sundial"
        ]
@@ -2352,33 +2365,11 @@
      ],
      [
       "E",
-      "F",
-      [
-       [
-        "intended"
-       ]
-      ]
-     ],
-     [
-      "E",
       "H",
       [
        [
         "intended",
         "Stopwatch"
-       ]
-      ]
-     ],
-     [
-      "F",
-      "E",
-      [
-       [
-        "glitch"
-       ],
-       [
-        "intended",
-        "Hook"
        ]
       ]
      ],
@@ -2457,7 +2448,7 @@
       ]
      ],
      "PuertaSky2": [
-      "E",
+      "F",
       [
        [
         "intended"
@@ -2559,15 +2550,10 @@
       ]
      ],
      "pick:Sky1|BP_PendulumStikeLoot_C_UAID_74563CBA697E038202_1474789398": [
-      "E",
+      "F",
       [
        [
-        [
-         "trick",
-         "extreme"
-        ],
-        "Crunia's Wings",
-        "Hook",
+        "intended",
         "Pendulum"
        ]
       ]
@@ -2617,7 +2603,7 @@
       ]
      ],
      "pick:Sky1|Cofre_C_UAID_74563CBA697E1CD802_1802641415": [
-      "F",
+      "G",
       [
        [
         "intended",
@@ -2796,7 +2782,7 @@
      ],
      [
       "D",
-      "F",
+      "G",
       [
        [
         "intended",
@@ -2816,7 +2802,27 @@
       ]
      ],
      [
+      "E",
       "F",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "E",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "G",
       "D",
       [
        [
@@ -3075,7 +3081,7 @@
        [
         "intended",
         "Crunia's Wings",
-        "Pendulum"
+        "Stopwatch"
        ]
       ]
      ],
@@ -3375,6 +3381,351 @@
      ]
     ]
    },
+   "School3": {
+    "pad": [
+     "C",
+     [
+      [
+       "intended"
+      ]
+     ]
+    ],
+    "doors": {
+     "PuertaLibrary": [
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "PuertaSadnessB": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "PuertaSchool2B": [
+      "G",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "spots": {
+     "pick:School3|BP_GashaCoin_C_UAID_74563CBA697E49CF02_1574446023": [
+      "F",
+      [
+       [
+        "intended",
+        "Hook",
+        "Sundial"
+       ],
+       [
+        "oob",
+        "Pendulum"
+       ],
+       [
+        "trick",
+        "Sundial"
+       ]
+      ]
+     ],
+     "pick:School3|BP_GashaCoin_C_UAID_74563CBA697EB9A102_1401787169": [
+      "A",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     "pick:School3|BP_RainbowInk_C_UAID_74563CBA697E6CA602_1515047900": [
+      "C",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1243369918": [
+      "F",
+      [
+       [
+        "intended",
+        "Pendulum",
+        "Sundial"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ],
+        "Pendulum"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ]
+       ]
+      ]
+     ],
+     "pick:School3|CofreSimple_C_UAID_74563CBA697E0EAD02_1248322920": [
+      "F",
+      [
+       [
+        "intended",
+        "Pendulum",
+        "Sundial"
+       ],
+       [
+        "oob",
+        "Pendulum"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ]
+       ]
+      ]
+     ],
+     "pick:School3|Cofre_C_UAID_74563CBA697EA90B03_2133293789": [
+      "B",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "trick",
+        "Pendulum"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     "pick:School3|Cofre_C_UAID_CC28AA492A1CE1E902_2069031448": [
+      "F",
+      [
+       [
+        "intended",
+        "Pendulum",
+        "Sundial"
+       ],
+       [
+        "oob",
+        "Pendulum"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ]
+       ]
+      ]
+     ]
+    },
+    "gates": [
+     [
+      "A",
+      "B",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "A",
+      "G",
+      "never"
+     ],
+     [
+      "B",
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "B",
+      "C",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "B",
+      "C",
+      [
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "F",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "E",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "F",
+      [
+       [
+        "trick"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ],
+        "Pendulum"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "C",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "D",
+      [
+       [
+        "normal"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "G",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "G",
+      "A",
+      [
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "G",
+      "F",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ]
+    ]
+   },
    "Forest4": {
     "pad": [
      "D",
@@ -3386,7 +3737,7 @@
     ],
     "doors": {
      "PuertaAncientTemple4": [
-      "E",
+      "G",
       [
        [
         "intended"
@@ -3417,6 +3768,10 @@
        [
         "intended",
         "Hook"
+       ],
+       [
+        "trick",
+        "Crunia's Wings"
        ]
       ]
      ],
@@ -3585,7 +3940,7 @@
      ],
      [
       "A",
-      "E",
+      "G",
       "never"
      ],
      [
@@ -3719,16 +4074,16 @@
      ],
      [
       "E",
-      "A",
+      "D",
       [
        [
-        "trick"
+        "intended"
        ]
       ]
      ],
      [
       "E",
-      "D",
+      "G",
       [
        [
         "intended"
@@ -3750,6 +4105,31 @@
       [
        [
         "intended"
+       ]
+      ]
+     ],
+     [
+      "G",
+      "A",
+      [
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "G",
+      "E",
+      [
+       [
+        "intended",
+        "Crunia's Wings"
+       ],
+       [
+        [
+         "trick",
+         "extreme"
+        ]
        ]
       ]
      ]
@@ -4296,13 +4676,302 @@
      ]
     ]
    },
+   "Library_GB": {
+    "pad": [
+     "B",
+     [
+      [
+       "intended"
+      ]
+     ]
+    ],
+    "doors": {
+     "PuertaSchool": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "PuertaSentinel": [
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "spots": {
+     "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E4BCF02_1335603416": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|BP_GashaCoin_C_UAID_74563CBA697E6BA602_1929069636": [
+      "D",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     "pick:Library_GB|BP_GearCurrency_C_UAID_74563CBA697E33A602_1689293932": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|BP_GearCurrency_C_UAID_74563CBA697E6BA602_1577816635": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|BP_MusicBox_C_UAID_74563CBA697E33A602_1689300936": [
+      "C",
+      null
+     ],
+     "pick:Library_GB|BP_PendulumStikeLoot_C_UAID_74563CBA697E33A602_1689296933": [
+      "A",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ]
+      ]
+     ],
+     "pick:Library_GB|BP_RainbowInk_C_UAID_74563CBA697E33A602_1689303937": [
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|CofreSimple_C_UAID_74563CBA697E33A602_1689289929": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|CofreSimple_C_UAID_74563CBA697E37A602_1390052497": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|CofreSimple_C_UAID_74563CBA697EB4A702_1693550538": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|CofreSimple_C_UAID_74563CBA697ECCD102_1555160137": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|Cofre_C_1": [
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Library_GB|Cofre_C_UAID_74563CBA697E64FF02_1136562723": [
+      "D",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     "pick:Library_GB|Cofre_C_UAID_74563CBA697EB0A702_1671983280": [
+      "F",
+      [
+       [
+        "intended",
+        "Hook",
+        "Stopwatch"
+       ]
+      ]
+     ],
+     "pick:Library_GB|Cofre_C_UAID_74563CBA697ECC0F03_1220998665": [
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "gates": [
+     [
+      "A",
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "A",
+      "D",
+      [
+       [
+        "trick",
+        "Crunia's Wings"
+       ]
+      ]
+     ],
+     [
+      "A",
+      "E",
+      "never"
+     ],
+     [
+      "B",
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "B",
+      "C",
+      [
+       [
+        "intended",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "intended",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "E",
+      [
+       [
+        "intended",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "A",
+      [
+       [
+        "intended",
+        "Crunia's Wings",
+        "Hook"
+       ],
+       [
+        "trick",
+        "Crunia's Wings"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "F",
+      [
+       [
+        "intended",
+        "Stopwatch"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "A",
+      [
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "C",
+      "never"
+     ],
+     [
+      "F",
+      "D",
+      [
+       [
+        "intended",
+        "Stopwatch"
+       ]
+      ]
+     ]
+    ]
+   },
    "Wrath_GB": {
     "doors": {
      "PuertaCaves": [
       "A",
       [
        [
-        "normal"
+        "intended"
        ]
       ]
      ],
@@ -4365,7 +5034,7 @@
     ],
     "doors": {
      "PuertaAncientTemple": [
-      "C",
+      "D",
       [
        [
         "intended"
@@ -4404,7 +5073,7 @@
       ]
      ],
      "pick:Archipelagos|BP_GearCurrency_C_UAID_74563CBA697EF5A302_1144771924": [
-      "C",
+      "D",
       [
        [
         "intended",
@@ -4416,7 +5085,7 @@
       ]
      ],
      "pick:Archipelagos|BP_MusicBox_C_UAID_74563CBA697EF1A302_1311111187": [
-      "C",
+      "D",
       [
        [
         "intended"
@@ -4519,7 +5188,7 @@
       ]
      ],
      "pick:Archipelagos|CofreSimple_C_UAID_74563CBA697EF5A302_1075574923": [
-      "C",
+      "D",
       [
        [
         "intended"
@@ -4536,7 +5205,7 @@
       ]
      ],
      "pick:Archipelagos|Cofre_C_UAID_74563CBA697E42EA02_1596685351": [
-      "C",
+      "D",
       [
        [
         "intended",
@@ -4556,7 +5225,7 @@
       ]
      ],
      "pick:Archipelagos|Cofre_C_UAID_74563CBA697EAC0B03_1934749171": [
-      "C",
+      "D",
       [
        [
         "intended",
@@ -4582,16 +5251,16 @@
      [
       "A",
       "C",
-      "never"
-     ],
-     [
-      "A",
-      "C",
       [
        [
         "glitch"
        ]
       ]
+     ],
+     [
+      "A",
+      "D",
+      "never"
      ],
      [
       "B",
@@ -4627,15 +5296,6 @@
       "C",
       "A",
       "never"
-     ],
-     [
-      "C",
-      "A",
-      [
-       [
-        "glitch"
-       ]
-      ]
      ],
      [
       "C",
@@ -4646,7 +5306,42 @@
         "Hook"
        ],
        [
+        "normal",
+        "Crunia's Wings"
+       ],
+       [
         "trick"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "extreme"
+       ],
+       [
+        "intended",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "A",
+      [
+       [
+        "glitch"
        ]
       ]
      ],
@@ -4657,6 +5352,32 @@
        [
         "intended",
         "Crunia's Wings"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "normal"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "trick"
        ]
       ]
      ]
@@ -5161,6 +5882,473 @@
       [
        [
         "intended"
+       ]
+      ]
+     ]
+    ]
+   },
+   "Sky2": {
+    "pad": [
+     "E",
+     [
+      [
+       "intended"
+      ]
+     ]
+    ],
+    "doors": {
+     "PuertaSky1": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "PuertaSky2": [
+      "G",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "spots": {
+     "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E43AA02_1669086936": [
+      "D",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "trick",
+        "Crunia's Wings"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_GashaCoin_C_UAID_74563CBA697E45AA02_1703444432": [
+      "F",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ],
+       [
+        "trick",
+        "Time Bomb"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1669088937": [
+      "I",
+      [
+       [
+        "intended",
+        "Crunia's Wings",
+        "Hook"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_GearCurrency_C_UAID_74563CBA697E43AA02_1890144943": [
+      "B",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "normal"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_MusicBox_C_UAID_74563CBA697E43AA02_1669093940": [
+      "F",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_PendulumStikeLoot_C_UAID_74563CBA697E43AA02_1669090938": [
+      "D",
+      [
+       [
+        "intended",
+        "Pendulum"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_PendulumStikeLoot_C_UAID_74563CBA697E4DCF02_1258881907": [
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|BP_RainbowInk_C_UAID_74563CBA697E43AA02_1669097942": [
+      "E",
+      [
+       [
+        "intended",
+        "Hook",
+        "Pendulum",
+        "Sundial"
+       ]
+      ]
+     ],
+     "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1255241032": [
+      "H",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|CofreSimple_C_UAID_74563CBA697E8DCB02_1258067034": [
+      "H",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|Cofre_C_UAID_74563CBA697E43AA02_1669080932": [
+      "B",
+      [
+       [
+        "intended",
+        "Hook",
+        "Sundial"
+       ],
+       [
+        "trick",
+        "Crunia's Wings",
+        "Hook"
+       ],
+       [
+        "trick",
+        "Hook"
+       ],
+       [
+        "trick",
+        "Time Bomb"
+       ]
+      ]
+     ],
+     "pick:Sky2|Cofre_C_UAID_74563CBA697E43AA02_1669082934": [
+      "C",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "normal"
+       ],
+       [
+        "trick",
+        "Crunia's Wings",
+        "Hook"
+       ]
+      ]
+     ],
+     "pick:Sky2|Cofre_C_UAID_74563CBA697E67C802_1477999312": [
+      "H",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|Cofre_C_UAID_74563CBA697EA60B03_1227235033": [
+      "D",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "pick:Sky2|Cofre_C_UAID_74563CBA697EAD0B03_1099162401": [
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "gates": [
+     [
+      "A",
+      "B",
+      [
+       [
+        "intended",
+        "Hook",
+        "Sundial"
+       ],
+       [
+        "trick",
+        "Hook"
+       ]
+      ]
+     ],
+     [
+      "A",
+      "I",
+      [
+       [
+        "intended",
+        "Crunia's Wings",
+        "Stopwatch"
+       ],
+       [
+        "trick",
+        "Stopwatch"
+       ],
+       [
+        [
+         "trick",
+         "oob"
+        ]
+       ]
+      ]
+     ],
+     [
+      "B",
+      "A",
+      [
+       [
+        "intended",
+        "Hook"
+       ],
+       [
+        "normal"
+       ]
+      ]
+     ],
+     [
+      "B",
+      "C",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "B",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "normal"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "D",
+      [
+       [
+        "intended",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "C",
+      "E",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "normal",
+        "Crunia's Wings"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "C",
+      [
+       [
+        "normal",
+        "Crunia's Wings"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "D",
+      "F",
+      [
+       [
+        "intended",
+        "Hook",
+        "Sundial"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "C",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "normal",
+        "Crunia's Wings"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "D",
+      [
+       [
+        "intended",
+        "Sundial"
+       ],
+       [
+        "trick",
+        "Time Bomb"
+       ],
+       [
+        [
+         "trick",
+         "extreme"
+        ]
+       ]
+      ]
+     ],
+     [
+      "E",
+      "F",
+      [
+       [
+        "intended",
+        "Crunia's Wings",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "G",
+      [
+       [
+        "intended",
+        "Hook",
+        "Pendulum",
+        "Sundial"
+       ],
+       [
+        "trick",
+        "Crunia's Wings"
+       ]
+      ]
+     ],
+     [
+      "E",
+      "H",
+      [
+       [
+        "intended",
+        "Crunia's Wings",
+        "Sundial"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "D",
+      [
+       [
+        "normal",
+        "Crunia's Wings"
+       ],
+       [
+        "trick"
+       ]
+      ]
+     ],
+     [
+      "F",
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "G",
+      "E",
+      [
+       [
+        "trick",
+        "Crunia's Wings"
+       ],
+       [
+        [
+         "trick",
+         "oob",
+         "extreme"
+        ]
+       ]
+      ]
+     ],
+     [
+      "H",
+      "E",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "I",
+      "A",
+      [
+       [
+        "intended",
+        "Stopwatch"
        ]
       ]
      ]
@@ -6643,6 +7831,56 @@
      ]
     },
     "gates": []
+   },
+   "AncientTemple1_GB": {
+    "doors": {
+     "PuertaBurntForest": [
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     "PuertaForest1": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "spots": {
+     "unlock:Gadgets:0": [
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    },
+    "gates": [
+     [
+      "A",
+      "B",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ],
+     [
+      "B",
+      "A",
+      [
+       [
+        "intended"
+       ]
+      ]
+     ]
+    ]
    },
    "AncientTemple2": {
     "doors": {
