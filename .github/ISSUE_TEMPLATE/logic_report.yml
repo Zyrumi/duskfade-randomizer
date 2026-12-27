@@ -6,14 +6,14 @@ body:
     id: code
     attributes:
       label: Share code
-      description: Randomizer page on the main menu, Copy share code.
+      description: Click it at the top of the Randomizer page to copy it, or pause the game and pick RANDOMIZER.
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Randomizer version
-      description: The number in the zip's name, for example 0.2.0.
+      description: The number in the zip's name, for example 0.7.0.
     validations:
       required: true
   - type: textarea
