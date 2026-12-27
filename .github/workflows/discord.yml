@@ -36,6 +36,6 @@ jobs:
             TAG=$(gh release list --limit 1 --json tagName --jq '.[0].tagName')
           fi
           gh release view "$TAG" --json name,url --jq \
-            '{content: "**Duskfade Randomizer \(.name) is out!**\nDownload and what'"'"'s new: \(.url)\n\nActive seeds and multiworlds stay on the logic they were made with, so it is safe to update in the middle of a run.", allowed_mentions: {parse: []}}' > message.json
+            '{content: "**Duskfade Randomizer \(.name) is out!**\nRead what'"'"'s new and download it here: \(.url)", allowed_mentions: {parse: []}}' > message.json
           cat message.json
           curl --fail-with-body --silent --show-error -H "Content-Type: application/json" --data @message.json "$WEBHOOK"
