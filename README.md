@@ -20,7 +20,7 @@ Press M in the game for a map of the area you are in, with you, the path you wal
 
 The tracker (its own Start menu shortcut) lists the spots you can reach, level by level, and updates while you play. The README.txt inside the zip explains every option, the shop and the tracker.
 
-The logic (what you need to reach each spot and door) gets better as players report things. Pick Update logic on the Randomizer page to get the newest without downloading the randomizer again. Seeds you already have keep the logic they were made with. Casual logic is on from the start and only asks for what the normal game teaches you; the other Logic options make seeds harder. A share code only works when both players have the same version and the same logic.
+The logic (what you need to reach each spot and door) gets better as players report things. Pick Update logic on the Randomizer page to get the newest without downloading the randomizer again. Seeds you already have keep the logic they were made with. The Logic setting at the top of the Randomizer page decides how hard a seed can be. Casual is the default and only asks for what the normal game teaches you, and Normal, Advanced and Extreme ask for more. A share code only works when both players have the same version and the same logic.
 
 Duskfade can also be played in an [Archipelago](https://archipelago.gg) multiworld. Get duskfade.apworld from the same release, add it to Archipelago 0.6.8 or newer, and connect from the Randomizer page. The README.txt has the steps.
 
